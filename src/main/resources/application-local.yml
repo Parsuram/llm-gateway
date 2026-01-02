@@ -1,0 +1,10 @@
+# Local profile configuration
+# Uses the local stub implementation for testing without external API calls
+
+llm:
+  provider: local
+
+logging:
+  level:
+    com.vupico.llmgateway: DEBUG
+

@@ -1,0 +1,9 @@
+# Test profile configuration
+llm:
+  provider: local
+
+spring:
+  ai:
+    openai:
+      api-key: test-key
+
